@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "escapepet",
+  "version": "1.0.0",
+  "name": "Escape Pet",
+  "description": "Игрок может сбежать из окна Minecraft! Команда /escape запускает питомца на рабочий стол.",
+  "authors": ["MaxPro35k"],
+  "environment": "client",
+  "entrypoints": {
+    "main": ["ru.maxpro35.escapepet.EscapePetMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
