@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "escapepet",
+  "version": "1.0.0",
+  "name": "EscapePet",
+  "description": "Sneaks out of the window and lives on your desktop.",
+  "authors": ["Maxpro35k"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["ru.maxpro35.escapepet.EscapePetMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21",
+    "java": ">=21"
+  }
+}
